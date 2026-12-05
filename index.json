@@ -1,0 +1,74 @@
+{
+ "agentk": {
+  "ver": "2e604de671ec",
+  "file": "agentk-2e604de671ec.bin",
+  "kb": 437,
+  "at": "2026-12-05T18:31:38-0500"
+ },
+ "lmcc": {
+  "ver": "5173abaa5738",
+  "file": "lmcc-5173abaa5738.bin",
+  "kb": 5370,
+  "at": "2026-11-19T21:54:40-0500"
+ },
+ "art": {
+  "ver": "c5ec42d0002b",
+  "file": "art-c5ec42d0002b.bin",
+  "kb": 165,
+  "at": "2026-11-21T04:31:13-0500"
+ },
+ "agentk_assets": {
+  "ver": "abdcec466949",
+  "file": "agentk_assets-abdcec466949.bin",
+  "kb": 1177,
+  "at": "2026-11-27T07:15:36-0500"
+ },
+ "agentk_replies": {
+  "ver": "bf62e3fc9ec4",
+  "file": "agentk_replies-bf62e3fc9ec4.bin",
+  "kb": 1,
+  "at": "2026-12-01T00:50:17-0500"
+ },
+ "cpa": {
+  "ver": "e172cf78cb9d",
+  "file": "cpa-e172cf78cb9d.bin",
+  "kb": 833,
+  "at": "2026-11-17T15:18:47-0500"
+ },
+ "agentk_lz_decks": {
+  "ver": "3a1be5087d1e",
+  "file": "agentk_lz_decks-3a1be5087d1e.bin",
+  "kb": 33,
+  "at": "2026-12-05T18:31:39-0500"
+ },
+ "agentk_lz_comms": {
+  "ver": "ff8f1dcbe293",
+  "file": "agentk_lz_comms-ff8f1dcbe293.bin",
+  "kb": 37,
+  "at": "2026-12-05T18:31:39-0500"
+ },
+ "agentk_lz_diary": {
+  "ver": "a8f51dec757d",
+  "file": "agentk_lz_diary-a8f51dec757d.bin",
+  "kb": 45,
+  "at": "2026-12-05T16:31:54-0500"
+ },
+ "agentk_lz_places": {
+  "ver": "6c715089e1c9",
+  "file": "agentk_lz_places-6c715089e1c9.bin",
+  "kb": 61,
+  "at": "2026-12-05T18:31:39-0500"
+ },
+ "agentk_lz_timeline": {
+  "ver": "328cbaa6f777",
+  "file": "agentk_lz_timeline-328cbaa6f777.bin",
+  "kb": 1,
+  "at": "2026-12-05T15:25:24-0500"
+ },
+ "agentk_lz_watch": {
+  "ver": "d54e4cb649b5",
+  "file": "agentk_lz_watch-d54e4cb649b5.bin",
+  "kb": 2,
+  "at": "2026-11-21T21:00:38-0500"
+ }
+}
